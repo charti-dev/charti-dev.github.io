@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>甜心vlog免费高清观看_甜心vlog高清视频在线_甜心vlog高清热播推荐</title>
+<meta name="description" content="甜心vlog免费高清观看官网，提供甜心vlog系列高清视频在线播放、热播榜单、创作者动态与播放指南，多端流畅观看。" />
+<meta name="keywords" content="甜心vlog免费高清观看,甜心vlog高清视频在线,甜心vlog高清热播推荐">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --rose:#e0476a;
+  --rose-deep:#b52348;
+  --plum:#3d2440;
+  --plum-soft:#5a3a5e;
+  --ink:#2b1f2e;
+  --muted:#6d5f72;
+  --line:#e8dbe4;
+  --bg:#fbf6f8;
+  --card:#ffffff;
+  --gold:#c99449;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(61,36,64,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,h4{line-height:1.35;font-weight:700;color:var(--plum)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.25rem;font-weight:800;color:var(--rose-deep);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ff8fa6,var(--rose) 60%,var(--rose-deep));
+  box-shadow:0 4px 12px rgba(224,71,106,.35);
+  flex:none;
+}
+.nav{display:flex;align-items:center;gap:1.4rem;font-size:.95rem}
+.nav a{
+  padding:.35rem .1rem;color:var(--plum-soft);font-weight:600;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--rose);border-bottom-color:var(--rose)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--plum);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(224,71,106,.16),transparent 62%),
+    radial-gradient(700px 380px at 92% 18%,rgba(61,36,64,.14),transparent 60%),
+    linear-gradient(180deg,#fffdfe,#fbf2f6);
+  padding:clamp(2.6rem,6vw,4.4rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--rose-deep);background:#fff;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rose)}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);
+  letter-spacing:-.5px;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--rose)}
+.hero-lead{color:var(--muted);font-size:clamp(.98rem,1.5vw,1.08rem);max-width:44ch;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--rose),var(--rose-deep));
+  color:#fff;box-shadow:0 8px 20px rgba(181,35,72,.28);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(181,35,72,.36)}
+.btn-ghost{
+  background:#fff;color:var(--plum);border:1px solid var(--line);
+}
+.btn-ghost:hover{border-color:var(--rose);color:var(--rose)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid var(--line);padding-top:1.2rem}
+.hero-stats dt{font-size:.78rem;color:var(--muted);font-weight:600}
+.hero-stats dd{font-size:1.32rem;font-weight:800;color:var(--rose-deep)}
+.hero-media{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid #fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(43,31,46,.82);color:#fff;
+  padding:.5rem .9rem;border-radius:12px;font-size:.82rem;
+  display:flex;align-items:center;gap:.5rem;backdrop-filter:blur(6px);
+}
+.hero-badge b{color:#ffd7e1}
+
+/* ---------- generic sections ---------- */
+section{padding:clamp(2.6rem,5.5vw,4rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin-bottom:.6rem}
+.sec-head p{color:var(--muted);font-size:.98rem}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--rose);text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;
+  padding:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.5rem .95rem;
+}
+.search-box input{
+  border:none;background:none;outline:none;font-size:.92rem;
+  color:var(--ink);width:100%;font-family:inherit;
+}
+.search-box input::placeholder{color:#a899a9}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  padding:.42rem .95rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  color:var(--plum-soft);background:var(--bg);border:1px solid var(--line);
+  transition:.22s;
+}
+.tag-btn:hover{border-color:var(--rose);color:var(--rose)}
+.tag-btn.active{background:var(--rose);color:#fff;border-color:var(--rose)}
+.filter-hint{font-size:.85rem;color:var(--muted);flex-basis:100%}
+
+/* ---------- video cards ---------- */
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(61,36,64,.18);border-color:#f0c9d5}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-chip{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--rose-deep);font-size:.75rem;font-weight:800;
+  padding:.24rem .6rem;border-radius:999px;
+}
+.card-time{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(43,31,46,.8);
+  color:#fff;font-size:.74rem;padding:.2rem .5rem;border-radius:8px;
+}
+.card-body{padding:1.05rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;line-height:1.5}
+.card-desc{font-size:.88rem;color:var(--muted);line-height:1.7;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted)}
+.card-actions{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.75rem;margin-top:.3rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;font-weight:600;
+  color:var(--plum-soft);background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.34rem .78rem;transition:.22s;
+}
+.act-btn:hover{border-color:var(--rose);color:var(--rose)}
+.act-btn.liked{background:#ffeaf0;color:var(--rose-deep);border-color:#f3bccb}
+.act-btn.saved{background:#fff6e6;color:#9a6b1e;border-color:#ecd4a8}
+.empty{
+  grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--muted);
+  border:2px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- feature / split section ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split.rev .split-media{order:-1}
+.feature-list{list-style:none;display:grid;gap:.9rem;margin-top:1.2rem}
+.feature-list li{
+  display:flex;gap:.8rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+}
+.feature-list .dot{
+  flex:none;width:26px;height:26px;border-radius:8px;
+  background:#ffeaf0;color:var(--rose-deep);font-size:.8rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.feature-list strong{display:block;font-size:.96rem}
+.feature-list span.sub{font-size:.86rem;color:var(--muted)}
+
+/* ---------- ranking table ---------- */
+.rank-list{display:grid;gap:.8rem}
+.rank-row{
+  display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1.1rem;transition:.24s;
+}
+.rank-row:hover{border-color:#f0c9d5;transform:translateX(4px)}
+.rank-no{
+  font-size:1.1rem;font-weight:800;color:var(--rose);
+  width:44px;height:44px;border-radius:12px;background:#ffeaf0;
+  display:flex;align-items:center;justify-content:center;
+}
+.rank-info h3{font-size:.98rem}
+.rank-info p{font-size:.84rem;color:var(--muted)}
+.rank-score{font-weight:800;color:var(--plum);font-size:.95rem}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;color:var(--plum);
+}
+.faq-q:hover{color:var(--rose)}
+.faq-q .plus{
+  flex:none;width:26px;height:26px;border-radius:50%;background:var(--bg);
+  color:var(--rose-deep);display:flex;align-items:center;justify-content:center;
+  font-weight:800;transition:transform .3s,background .3s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:#ffeaf0}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{font-size:.9rem;color:var(--muted)}
+
+/* ---------- news / editorial ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:.25s;
+}
+.news-card:hover{transform:translateY(-4px);border-color:#f0c9d5}
+.news-date{font-size:.78rem;font-weight:700;color:var(--gold);letter-spacing:.05em}
+.news-card h3{font-size:1rem;margin:.5rem 0 .5rem}
+.news-card p{font-size:.88rem;color:var(--muted)}
+
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--plum),#5b2d47 60%,var(--rose-deep));
+  border-radius:24px;padding:clamp(1.8rem,4vw,3rem);color:#fff;
+  display:grid;grid-template-columns:1.3fr auto;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem);margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.82);font-size:.96rem;max-width:52ch}
+.cta-band .btn{background:#fff;color:var(--rose-deep)}
+.cta-band .btn:hover{transform:translateY(-2px)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#2b1c2e;color:#d9c8dd;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer a{color:#c6b1cc;font-size:.88rem;display:block;padding:.22rem 0;transition:.2s}
+.site-footer a:hover{color:#ff9db2}
+.footer-about p{font-size:.88rem;line-height:1.85;color:#bda8c4;max-width:38ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#a793ae;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;
+  background:var(--rose);color:#fff;font-size:1.1rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 22px rgba(181,35,72,.34);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--plum);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:80;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:0 12px 30px rgba(43,31,46,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .split.rev .split-media{order:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:0 5vw;max-height:0;overflow:hidden;
+    transition:max-height .35s ease;box-shadow:0 12px 24px rgba(61,36,64,.10);
+  }
+  .nav.open{max-height:340px;padding:.5rem 5vw 1rem}
+  .nav a{padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:flex}
+  .header-inner{position:relative}
+  .hero-stats{gap:1.1rem}
+  .rank-row{grid-template-columns:44px 1fr;row-gap:.4rem}
+  .rank-score{grid-column:2;justify-self:start}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"甜心vlog",
+  "alternateName":"甜心vlog免费高清观看",
+  "url":"https://www.tianxinvlog.example/",
+  "description":"甜心vlog免费高清观看官网，提供甜心vlog系列高清视频在线播放、热播榜单与创作者动态。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianxinvlog.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="甜心vlog 首页">
+      <span class="logo-mark" aria-hidden="true"></span>甜心vlog
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#highlights">高清亮点</a>
+      <a href="#episodes">热播片单</a>
+      <a href="#playguide">观看体验</a>
+      <a href="#ranking">口碑榜单</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">甜心vlog · 高清在线专区</span>
+        <h1>甜心vlog免费高清观看，把每一段日常拍成<em>清晰好看的画面</em></h1>
+        <p class="hero-lead">甜心vlog以真实生活记录为主线，提供甜心vlog高清视频在线播放体验。从清晨的第一杯咖啡到夜晚的散步，每一集都保留自然光线与细腻声音，让观看变得轻松不费力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">进入热播片单</a>
+          <a class="btn btn-ghost" href="#playguide">了解播放体验</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>已上线剧集</dt><dd>1,280+</dd></div>
+          <div><dt>月均观看人次</dt><dd>320 万</dd></div>
+          <div><dt>画质档位</dt><dd>最高 4K</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="甜心vlog高清视频拍摄场景：手持相机在窗边记录生活片段">
+        <figcaption class="hero-badge"><b>今日推荐</b> 甜心vlog城市清晨系列</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Highlights</span>
+        <h2>为什么甜心vlog免费高清观看更耐看</h2>
+        <p>甜心vlog的内容并不追求夸张的剪辑，而是把重心放在画面质感与叙事节奏上。平台在画质、声音与加载速度三方面做了长期打磨，让甜心vlog高清视频在线的体验更加稳定。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=80" alt="甜心vlog高清画质展示：阳光下的桌面与咖啡杯细节">
+          </div>
+          <div class="card-body">
+            <h3>原生高清画质，不做二次压缩</h3>
+            <p class="card-desc">甜心vlog免费高清观看采用分片传输策略，根据当前网络自动匹配清晰度。画面细节保留完整，纹理与光影不会因为压缩而糊成一片。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="甜心vlog播放界面示意：在笔记本与手机上同步观看高清视频">
+          </div>
+          <div class="card-body">
+            <h3>多端衔接，进度自动续播</h3>
+            <p class="card-desc">在手机上看到一半，换成平板或电脑打开，甜心vlog高清热播推荐会自动从上次位置继续播放，不必手动拖动寻找。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="甜心vlog创作者在户外进行生活记录拍摄">
+          </div>
+          <div class="card-body">
+            <h3>创作者原声，保留现场氛围</h3>
+            <p class="card-desc">街角的风声、咖啡馆的轻音乐、雨落在伞面的节奏，都被完整收录。观看甜心vlog时，声音层次和画面一样重要。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Episodes</span>
+        <h2>甜心vlog热播片单与分类筛选</h2>
+        <p>下面的片单覆盖日常、旅行、城市与手作等方向。你可以用搜索框或标签快速找到想看的甜心vlog高清视频，点击爱心可以点赞，点击收藏会记住你的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索片单标题或关键词，如：清晨、露营、手作" aria-label="搜索甜心vlog片单">
+        </label>
+        <div class="tags" id="tagGroup" role="group" aria-label="按分类筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="日常">日常</button>
+          <button class="tag-btn" data-tag="旅行">旅行</button>
+          <button class="tag-btn" data-tag="城市">城市</button>
+          <button class="tag-btn" data-tag="手作">手作</button>
+        </div>
+        <p class="filter-hint" id="filterHint" aria-live="polite">共 8 部片单，当前显示全部。</p>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="日常" data-title="清晨七点的甜心vlog厨房时光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=700&q=80" alt="甜心vlog厨房时光：清晨阳光下的面包与手冲咖啡">
+            <span class="card-chip">日常</span>
+            <span class="card-time">12:40</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨七点的甜心vlog厨房时光</h3>
+            <p class="card-desc">从磨豆到出炉，用一台固定机位记录早餐全过程。甜心vlog高清视频在线播放时，能看到面粉扬起的细微颗粒。</p>
+            <div class="card-meta"><span>更新于 12 月 2 日</span><span>8.9 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="1284"><span aria-hidden="true">♥</span><span class="like-count">1284</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="旅行" data-title="甜心vlog山野露营的黄昏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=700&q=80" alt="甜心vlog山野露营黄昏场景：帐篷与远处山脉晚霞">
+            <span class="card-chip">旅行</span>
+            <span class="card-time">18:05</span>
+          </div>
+          <div class="card-body">
+            <h3>甜心vlog山野露营的黄昏</h3>
+            <p class="card-desc">搭帐篷、烧水、等日落。本集是甜心vlog高清热播推荐中适合放松的一期，画面里的暖色调来自自然的黄昏光线。</p>
+            <div class="card-meta"><span>更新于 12 月 1 日</span><span>6.4 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="946"><span aria-hidden="true">♥</span><span class="like-count">946</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市" data-title="甜心vlog城市夜行记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="甜心vlog城市夜行：霓虹灯下的街道与行人">
+            <span class="card-chip">城市</span>
+            <span class="card-time">15:22</span>
+          </div>
+          <div class="card-body">
+            <h3>甜心vlog城市夜行记录</h3>
+            <p class="card-desc">沿着旧街走到河堤，镜头跟随脚步节奏推进。甜心vlog免费高清观看时，夜间的霓虹与倒影层次清晰。</p>
+            <div class="card-meta"><span>更新于 11 月 29 日</span><span>7.2 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="1103"><span aria-hidden="true">♥</span><span class="like-count">1103</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手作" data-title="甜心vlog陶土杯的一整天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=700&q=80" alt="甜心vlog手作陶土：双手在转盘上塑形陶杯">
+            <span class="card-chip">手作</span>
+            <span class="card-time">21:10</span>
+          </div>
+          <div class="card-body">
+            <h3>甜心vlog陶土杯的一整天</h3>
+            <p class="card-desc">从揉泥到上釉，全程近景拍摄。喜欢手作内容的观众，可以在甜心vlog高清视频在线观看中看到指尖与陶土的互动。</p>
+            <div class="card-meta"><span>更新于 11 月 27 日</span><span>5.1 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="782"><span aria-hidden="true">♥</span><span class="like-count">782</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-title="甜心vlog周末阳台小菜园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=80" alt="甜心vlog阳台小菜园：绿植与浇水壶在阳光下">
+            <span class="card-chip">日常</span>
+            <span class="card-time">09:48</span>
+          </div>
+          <div class="card-body">
+            <h3>甜心vlog周末阳台小菜园</h3>
+            <p class="card-desc">播下种子到长出嫩芽，用固定的角度做时间记录。这一集在甜心vlog高清热播推荐中口碑很好，节奏松弛。</p>
+            <div class="card-meta"><span>更新于 11 月 25 日</span><span>4.6 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="655"><span aria-hidden="true">♥</span><span class="like-count">655</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="旅行" data-title="甜心vlog海岛清晨的潮声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="甜心vlog海岛清晨：海浪与沙滩上的浅色阳光">
+            <span class="card-chip">旅行</span>
+            <span class="card-time">14:36</span>
+          </div>
+          <div class="card-body">
+            <h3>甜心vlog海岛清晨的潮声</h3>
+            <p class="card-desc">凌晨五点出发等第一道日光，镜头从沙滩一直推到海平线。甜心vlog免费高清观看时，浪花的细碎质感很打动人。</p>
+            <div class="card-meta"><span>更新于 11 月 22 日</span><span>9.0 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="1338"><span aria-hidden="true">♥</span><span class="like-count">1338</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市" data-title="甜心vlog旧书店的下午">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=80" alt="甜心vlog旧书店：木质书架与暖黄灯光">
+            <span class="card-chip">城市</span>
+            <span class="card-time">11:18</span>
+          </div>
+          <div class="card-body">
+            <h3>甜心vlog旧书店的下午</h3>
+            <p class="card-desc">在巷子深处的一家旧书店待了三小时。甜心vlog高清视频在线用缓慢的横移镜头，把书脊与光影一一带过。</p>
+            <div class="card-meta"><span>更新于 11 月 20 日</span><span>3.8 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="520"><span aria-hidden="true">♥</span><span class="like-count">520</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手作" data-title="甜心vlog花束包扎练习">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="甜心vlog花束包扎：桌面上摆放的鲜花与包装纸">
+            <span class="card-chip">手作</span>
+            <span class="card-time">16:02</span>
+          </div>
+          <div class="card-body">
+            <h3>甜心vlog花束包扎练习</h3>
+            <p class="card-desc">从配色到修剪，再到最后的麻绳收口。甜心vlog高清热播推荐把这集放在首页，因为细节镜头特别丰富。</p>
+            <div class="card-meta"><span>更新于 11 月 18 日</span><span>4.2 万次播放</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-likes="608"><span aria-hidden="true">♥</span><span class="like-count">608</span></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="playguide">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Experience</span>
+        <h2>甜心vlog高清视频在线：观看体验的三个关键点</h2>
+        <p style="color:var(--muted)">很多人第一次打开甜心vlog免费高清观看时，最先注意到的是加载快、画面稳。这背后的取舍其实并不复杂，关键在于把技术资源用在真正影响观感的地方。</p>
+        <ul class="feature-list">
+          <li>
+            <span class="dot">01</span>
+            <div>
+              <strong>自适应码率，弱网也不卡</strong>
+              <span class="sub">播放器会实时检测带宽，在 720P 与 1080P 之间平滑切换，避免反复缓冲打断叙事节奏。</span>
+            </div>
+          </li>
+          <li>
+            <span class="dot">02</span>
+            <div>
+              <strong>预加载关键帧</strong>
+              <span class="sub">在甜心vlog高清热播推荐列表里滑动时，系统会提前加载下一集的封面与首个片段，减少等待。</span>
+            </div>
+          </li>
+          <li>
+            <span class="dot">03</span>
+            <div>
+              <strong>兼容移动端手势</strong>
+              <span class="sub">双击暂停、左右滑动调进度、上滑切换清晰度，横竖屏都能顺畅操作，通勤路上也能继续看。</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="甜心vlog多设备观看体验：平板与手机同时播放高清视频">
+      </figure>
+    </div>
+  </section>
+
+  <section id="ranking">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Ranking</span>
+        <h2>甜心vlog高清热播推荐口碑榜</h2>
+        <p>榜单依据播放完成率、收藏数与评论热度综合计算，每周一更新一次。上榜内容均为甜心vlog高清视频在线专区中观众反复回看的作品。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-row">
+          <div class="rank-no">01</div>
+          <div class="rank-info">
+            <h3>海岛清晨的潮声</h3>
+            <p>旅行方向 · 完成率 92% · 收藏 3.1 万</p>
+          </div>
+          <div class="rank-score">9.7</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">02</div>
+          <div class="rank-info">
+            <h3>清晨七点的厨房时光</h3>
+            <p>日常方向 · 完成率 89% · 收藏 2.4 万</p>
+          </div>
+          <div class="rank-score">9.5</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">03</div>
+          <div class="rank-info">
+            <h3>城市夜行记录</h3>
+            <p>城市方向 · 完成率 87% · 收藏 2.0 万</p>
+          </div>
+          <div class="rank-score">9.3</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">04</div>
+          <div class="rank-info">
+            <h3>山野露营的黄昏</h3>
+            <p>旅行方向 · 完成率 85% · 收藏 1.7 万</p>
+          </div>
+          <div class="rank-score">9.1</div>
+        </div>
+        <div class="rank-row">
+          <div class="rank-no">05</div>
+          <div class="rank-info">
+            <h3>陶土杯的一整天</h3>
+            <p>手作方向 · 完成率 83% · 收藏 1.5 万</p>
+          </div>
+          <div class="rank-score">8.9</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2>甜心vlog动态与创作者资讯</h2>
+        <p>这里记录甜心vlog近期的更新节奏、拍摄手记与观看小贴士，帮助新观众快速了解这个内容系列的气质与方向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-date">2026 年 12 月 2 日</span>
+          <h3>冬季光线系列开始更新</h3>
+          <p>甜心vlog在冬季会更多采用侧逆光拍摄，雪后街景与窗边暖灯是这一季的主题。观众可在甜心vlog免费高清观看专区按更新顺序浏览。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 11 月 28 日</span>
+          <h3>播放器清晰度切换优化上线</h3>
+          <p>针对移动网络环境，甜心vlog高清视频在线的码率切换时间缩短到 0.6 秒以内，地铁与室内弱信号下的卡顿明显减少。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 11 月 21 日</span>
+          <h3>手作主题片单扩充至 46 集</h3>
+          <p>陶艺、花艺、木工三个方向继续增加内容。甜心vlog高清热播推荐榜也同步调整了权重，更看重完播率与收藏数。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 年 11 月 14 日</span>
+          <h3>创作者手记：如何拍好清晨</h3>
+          <p>清晨的光变化很快，甜心vlog团队通常会准备两台机器同时记录，一台固定机位，一台跟随手持，后期再按节奏交叉剪辑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>甜心vlog免费高清观看常见问题</h2>
+        <p>以下是观众在了解甜心vlog高清视频在线时最常提出的问题，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>甜心vlog免费高清观看需要注册账号吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>基础观看不需要注册，打开页面即可播放。注册后可以获得收藏同步与观看进度记录，换设备时更方便继续观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>为什么有时画质会自动降低？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>播放器会根据当前带宽动态调整码率，以优先保证画面连贯。网络恢复后会自动回到更高的清晰度，也可以在播放设置里手动锁定画质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>甜心vlog高清热播推荐多久更新一次？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>榜单每周一更新，综合播放完成率、收藏数与评论热度计算。新上线的片单会先进入观察期，表现稳定后再进入榜单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>可以在手机上横屏全屏观看吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>支持。进入播放页后点击全屏按钮或旋转设备即可横屏观看，页面会自动隐藏导航栏，把更多空间留给画面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>收藏的片单会保存在哪里？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>收藏状态会保存在当前设备的浏览器中，登录账号后可以同步到云端，在任何设备上都能找到自己标记过的甜心vlog高清视频。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就开始你的甜心vlog高清观看计划</h2>
+          <p>把想看的片单加入收藏，挑一个安静的时段慢慢看。甜心vlog免费高清观看专区会持续更新，让每一次打开都有新的日常片段。</p>
+        </div>
+        <a class="btn" href="#episodes">回到热播片单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>甜心vlog</h4>
+        <p>甜心vlog是一个以真实生活记录为核心的内容品牌，专注甜心vlog免费高清观看与甜心vlog高清视频在线体验，把日常细节拍得清晰而耐看。</p>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <a href="#episodes">日常记录</a>
+        <a href="#episodes">旅行见闻</a>
+        <a href="#episodes">城市漫步</a>
+        <a href="#episodes">手作过程</a>
+      </div>
+      <div>
+        <h4>观看帮助</h4>
+        <a href="#playguide">播放体验</a>
+        <a href="#ranking">口碑榜单</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">动态资讯</a>
+      </div>
+      <div>
+        <h4>关注与分享</h4>
+        <a href="#top">返回顶部</a>
+        <a href="#highlights">高清亮点</a>
+        <a href="#news">创作者手记</a>
+        <a href="#faq">清晰度说明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 甜心vlog · 甜心vlog免费高清观看专题站</span>
+      <span>关键词：甜心vlog免费高清观看 / 甜心vlog高清视频在线 / 甜心vlog高清热播推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---- 搜索与标签筛选 ---- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagGroup .tag-btn'));
+  var filterHint = document.getElementById('filterHint');
+  var grid = document.getElementById('cardGrid');
+  var emptyBox = null;
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var desc = (card.querySelector('.card-desc').textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = kw === '' || title.indexOf(kw) > -1 || desc.indexOf(kw) > -1 || tag.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyBox){
+        emptyBox = document.createElement('div');
+        emptyBox.className = 'empty';
+        emptyBox.textContent = '没有找到匹配的片单，换个关键词或切换分类试试。';
+        grid.appendChild(emptyBox);
+      }
+      emptyBox.style.display = '';
+    }else if(emptyBox){
+      emptyBox.style.display = 'none';
+    }
+    var tagText = currentTag === '全部' ? '全部分类' : currentTag + '分类';
+    filterHint.textContent = '共 ' + cards.length + ' 部片单，' + tagText + '下当前显示 ' + visible + ' 部。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这集甜心vlog点了个赞' : '已取消点赞');
+    });
+  });
+
+  /* ---- 收藏 ---- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      var text = btn.querySelector('.save-text');
+      var icon = btn.firstElementChild;
+      text.textContent = saved ? '已收藏' : '收藏';
+      icon.textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏，稍后可继续观看' : '已从收藏中移除');
+    });
+  });
+
+  /* ---- FAQ 折叠 ---- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
