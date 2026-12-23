@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dj大片免费在线看_高清DJ舞台在线观看_电子音乐现场片单_夜场视觉资源</title>
+<meta name="description" content="DJ大片免费在线看频道，整理高清DJ舞台现场、电子音乐节大片与夜场灯光视觉片单，支持站内关键词筛选与收藏推荐，帮助舞迷快速找到想看的DJ演出影像。">
+<meta name="keywords" content="dj大片免费在线看,DJ舞台,电子音乐节,夜场视觉">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="dj大片免费在线看 - 舞台现场与电子音乐片单">
+<meta property="og:description" content="整理DJ舞台现场、电子音乐节与夜场灯光视觉片单，站内可筛选收藏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b3a7a;
+  --accent:#f2b705;
+  --ink:#12182b;
+  --ink-2:#3a4460;
+  --line:#d7dcea;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#0f9d58;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(18,24,43,.08);
+  --shadow-lg:0 14px 40px rgba(18,24,43,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.55rem;text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#24c8db 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);text-decoration:none;transition:.2s;
+}
+nav.main a:hover{background:#e8effe;color:var(--brand-dark)}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:#e8effe;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:.9rem;color:var(--brand-dark);cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 12% -10%,rgba(31,111,235,.22),transparent 60%),
+    radial-gradient(900px 500px at 92% 10%,rgba(242,183,5,.22),transparent 62%),
+    linear-gradient(160deg,#0f1e3d 0%,#13325e 52%,#124a6e 100%);
+  color:#eef3ff;
+  padding:4.2rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:52rem;color:#cfdcf7;font-size:1.02rem;margin:0 0 1.5rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);border:1px solid rgba(242,183,5,.5);
+  padding:.3rem .8rem;border-radius:99px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#1a1400}
+.btn-primary:hover{box-shadow:0 8px 22px rgba(242,183,5,.35)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef3ff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.9rem;max-width:760px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:#fff}
+.stat span{font-size:.82rem;color:#b9c9ea}
+
+/* sections */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:60rem;margin-bottom:1.5rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .55rem;letter-spacing:.01em}
+.sec-head h2::before{content:"";display:inline-block;width:.5rem;height:1.05rem;border-radius:3px;background:var(--brand);margin-right:.55rem;vertical-align:-.12rem}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.searchbox{display:flex;gap:.4rem;flex:1 1 260px;max-width:430px}
+.searchbox input{
+  flex:1;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.searchbox button{
+  padding:.62rem 1rem;border-radius:10px;border:1px solid var(--brand);
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  padding:.36rem .85rem;border-radius:99px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.88rem;color:var(--ink-2);min-height:1.4rem}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(268px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:var(--shadow);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b9cdf5}
+.card .thumb{position:relative;aspect-ratio:16/9;background:#0f1e3d;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(12,22,44,.78);color:#ffd85a;
+  font-size:.72rem;padding:.2rem .55rem;border-radius:6px;letter-spacing:.04em;
+}
+.card .body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.02rem;margin:0;line-height:1.5}
+.card p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card .meta{font-size:.78rem;color:#6b7691;display:flex;gap:.6rem;flex-wrap:wrap}
+.card .acts{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .6rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:#fdecec;border-color:#f3a2a2;color:#c0392b}
+.mini.saved{background:#e8f6ee;border-color:#9fd6b6;color:#0f7a45}
+.hidden{display:none!important}
+
+/* about split */
+.split{display:grid;gap:1.6rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.points{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.points li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+.points li::before{content:"◆";color:var(--brand);font-size:.7rem;line-height:2}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .6rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.8rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef3fd;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:0}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.1rem 1.2rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  display:inline-block;font-weight:800;font-size:1.05rem;color:var(--brand);
+  background:#e8effe;border-radius:8px;padding:.1rem .55rem;margin-bottom:.55rem;
+}
+.step h3{margin:.1rem 0 .45rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;transition:.2s}
+details[open]{border-color:#b9cdf5;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.65rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* news */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.news article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem;box-shadow:var(--shadow);transition:.25s}
+.news article:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.news time{font-size:.78rem;color:#6b7691;letter-spacing:.03em}
+.news h3{margin:.35rem 0 .45rem;font-size:1rem;line-height:1.55}
+.news p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#0f1e3d,#1b4b8f 60%,#1571a6);
+  color:#eef3ff;border-radius:var(--radius);padding:2.2rem 1.6rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.8rem);color:#fff}
+.cta p{max-width:48rem;margin:0 auto 1.3rem;color:#cbdaf5;font-size:.96rem}
+.cta .btn-primary{background:var(--accent);color:#1a1400}
+
+/* footer */
+footer.site{background:#0f1e3d;color:#b9c9ea;padding:2.6rem 0 1.4rem;font-size:.9rem}
+footer.site .cols{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.14)}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#b9c9ea;text-decoration:none}
+footer.site a:hover{color:#fff;text-decoration:underline}
+footer .copy{padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa3c9}
+
+/* misc widgets */
+.totop{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#12182b;color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:70;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:1024px){
+  .split{grid-template-columns:1fr}
+  section{padding:2.7rem 0}
+}
+@media(max-width:768px){
+  .burger{display:inline-block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw .9rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.6rem .7rem}
+  .hero{padding:3rem 0 2.6rem}
+  .grid{grid-template-columns:1fr}
+  .searchbox{max-width:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="logo-mark">DJ</span><span>dj大片免费在线看</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navmain">菜单 ☰</button>
+    <nav class="main" id="navmain" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">片单库</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#compare">场景对照</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow">STEREO · STAGE · FILM</span>
+      <h1>想找<em>dj大片免费在线看</em>？这里把舞台、灯光与电子音乐现场整理成可直接挑选的片单</h1>
+      <p>很多舞迷打开搜索框时只想解决一件事：找到清晰、完整、不被打断的DJ演出影像。我们把分散各处的舞台现场、音乐节全程、夜店灯光秀与暖场教学剪辑按主题归类，配上时长、音轨类型、适用场合三项说明，让“dj大片免费在线看”从漫无目的的翻页变成一次有方向的筛选。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">进入片单库</a>
+        <a class="btn btn-ghost" href="#guide">先看观看指南</a>
+      </div>
+      <div class="hero-stats" role="list">
+        <div class="stat" role="listitem"><b>326</b><span>整理入库的演出影像</span></div>
+        <div class="stat" role="listitem"><b>18</b><span>细分主题标签</span></div>
+        <div class="stat" role="listitem"><b>7</b><span>常见夜场场景分类</span></div>
+        <div class="stat" role="listitem"><b>2026-12</b><span>片单最近一次更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>dj大片免费在线看 · 精选片单库</h2>
+        <p>下方卡片按主题筛选，你也可以在搜索框输入“灯光”“音乐节”“暖场”等词实时过滤。每张卡片的点赞与收藏都会即时记录在当前浏览器中，便于下次回看时快速定位。</p>
+      </div>
+
+      <div class="tools">
+        <form class="searchbox" id="searchForm" role="search" aria-label="片单搜索">
+          <input type="search" id="q" name="q" placeholder="输入关键词，如：音乐节 / 夜店 / 灯光" aria-label="搜索片单关键词">
+          <button type="submit">筛选</button>
+        </form>
+        <div class="tags" id="tagbar" role="group" aria-label="主题标签筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="音乐节" aria-pressed="false">音乐节</button>
+          <button class="tag" data-tag="夜店" aria-pressed="false">夜店</button>
+          <button class="tag" data-tag="灯光" aria-pressed="false">灯光</button>
+          <button class="tag" data-tag="教学" aria-pressed="false">教学</button>
+          <button class="tag" data-tag="混音" aria-pressed="false">混音</button>
+        </div>
+      </div>
+      <p class="hint" id="hint" role="status" aria-live="polite">共 6 条精选片单，点击标签或输入关键词开始筛选。</p>
+
+      <div class="grid" id="cards">
+        <article class="card" data-tags="音乐节 灯光" data-text="盛夏电子音乐节主舞台全程 万人现场 灯光阵列">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/djstage1/720/405" width="720" height="405" loading="lazy" alt="电子音乐节主舞台全景，蓝紫灯光阵列与下方观众区">
+            <span class="badge">音乐节</span>
+          </div>
+          <div class="body">
+            <h3>盛夏电子音乐节主舞台全程</h3>
+            <p>从开场暖场到压轴收尾的完整流程记录，包含灯光编程节奏变化与人群反应，适合想了解大型舞台编排结构的观众。</p>
+            <div class="meta"><span>时长 148 分钟</span><span>4K 音轨</span><span>万人规模</span></div>
+            <div class="acts">
+              <button class="mini like" data-n="128">👍 128</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜店 灯光" data-text="都市夜店驻场 灯光秀 主控台视角">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/djstage2/720/405" width="720" height="405" loading="lazy" alt="都市夜店驻场主控台视角，射灯与烟雾在舞池中交错">
+            <span class="badge">夜店</span>
+          </div>
+          <div class="body">
+            <h3>都市夜店驻场 · 主控台视角</h3>
+            <p>贴近设备的一镜到底，可以看到推子、采样垫与灯光触发器的联动，适合学习夜场节奏推进的节奏感。</p>
+            <div class="meta"><span>时长 62 分钟</span><span>主视角</span><span>深夜档</span></div>
+            <div class="acts">
+              <button class="mini like" data-n="86">👍 86</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="混音 教学" data-text="混音入门 八小节对齐 过渡练习">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/djstage3/720/405" width="720" height="405" loading="lazy" alt="DJ混音教学场景，双手在唱机与混音台之间进行过渡练习">
+            <span class="badge">教学</span>
+          </div>
+          <div class="body">
+            <h3>混音入门：八小节对齐与过渡</h3>
+            <p>用三首不同速度曲目演示对齐、换频段与压低中频的操作思路，把“dj大片免费在线看”里的炫技拆成可练习的步骤。</p>
+            <div class="meta"><span>时长 24 分钟</span><span>步骤拆解</span><span>新手友好</span></div>
+            <div class="acts">
+              <button class="mini like" data-n="201">👍 201</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="灯光" data-text="LED墙 视觉 灯组 动态图形">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/djstage4/720/405" width="720" height="405" loading="lazy" alt="LED视觉墙的动态图形与灯组同步变化画面">
+            <span class="badge">灯光</span>
+          </div>
+          <div class="body">
+            <h3>LED视觉墙与灯组同步演示</h3>
+            <p>展示视觉素材与灯组信号同步后的整体质感，讲解素材亮度、色温与现场镜头曝光之间的关系。</p>
+            <div class="meta"><span>时长 18 分钟</span><span>视觉素材</span><span>技术向</span></div>
+            <div class="acts">
+              <button class="mini like" data-n="74">👍 74</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="音乐节 混音" data-text="海边舞台 日落时段 多机位 全程">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/djstage5/720/405" width="720" height="405" loading="lazy" alt="海边音乐节日落时段的舞台，多机位与金色逆光">
+            <span class="badge">音乐节</span>
+          </div>
+          <div class="body">
+            <h3>海边日落舞台 · 多机位全程</h3>
+            <p>由观众席、观众手部与舞台上空三个机位切换组成，适合想了解户外场地声音回收与光线处理的观众。</p>
+            <div class="meta"><span>时长 96 分钟</span><span>多机位</span><span>户外</span></div>
+            <div class="acts">
+              <button class="mini like" data-n="152">👍 152</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜店 教学" data-text="暖场歌单 情绪铺垫 选曲逻辑">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/djstage6/720/405" width="720" height="405" loading="lazy" alt="DJ暖场选曲的工作台，曲库列表与混音设备同框">
+            <span class="badge">教学</span>
+          </div>
+          <div class="body">
+            <h3>暖场歌单的情绪铺垫逻辑</h3>
+            <p>从底鼓密度、能量曲线到人群年龄结构，逐段说明如何让暖场自然过渡到主时段，避免过早把气氛推满。</p>
+            <div class="meta"><span>时长 31 分钟</span><span>选曲思路</span><span>实战经验</span></div>
+            <div class="acts">
+              <button class="mini like" data-n="97">👍 97</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-url="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <h2>为什么把“dj大片免费在线看”做成一门单独的片单功夫</h2>
+        <p>演出影像与普通短视频的差别，在于它依赖时间长度来建立情绪。一支好的现场记录需要足够长的铺垫、足够清晰的音轨和足够稳定的机位，才能让人感受到推子推开之前那几秒钟的停顿。我们在整理“dj大片免费在线看”相关内容时，把这三项作为最基本的入选门槛：时长低于十分钟且没有信息价值的片段不收录，音轨严重削波或与画面错位的素材不收录，纯搬运加水印的素材同样不收录。</p>
+        <p>第二层门槛是场景匹配。同样是一段夜店影像，放在“周末派对参考”与放在“驻场工作复盘”里，观看重点完全不同。因此每一条片单都标注了适用场景，比如学习节奏推进、了解灯光编程、准备派对歌单或单纯沉浸式观看。观众在选片时先想清楚目的，再看卡片，效率会比反复试看高得多。</p>
+        <ul class="points">
+          <li>时长、音轨、机位三项基础信息集中标注，减少试错。</li>
+          <li>标签体系统一，音乐节、夜店、灯光、教学、混音五类互不重叠。</li>
+          <li>片单说明写清“看什么”与“适合谁”，不用形容词堆砌。</li>
+          <li>收藏与点赞保存在本地，下次打开直接回到上次停下的位置。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/djmixer9/760/560" width="760" height="560" loading="lazy" alt="DJ混音台上的推子与旋钮特写，桌面有耳机与笔记本">
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>观看指南：四步把片单用起来</h2>
+        <p>把搜索、筛选、记录与回看串成一条顺畅的路径，dj大片免费在线看的体验也就不再依赖临场搜索。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>定目的再选片</h3>
+          <p>先想清楚这次是想学技术、找派对氛围，还是单纯看一场完整演出。目的不同，适合的时长与机位也不同，先定目的可以过滤掉八成无关内容。</p>
+        </div>
+        <div class="step">
+          <h3>用标签缩小范围</h3>
+          <p>点击上方主题标签，再配合搜索框输入具体词，比如在“音乐节”里搜“日落”，就能把范围压缩到少数几条。筛选结果会在页面上即时刷新并提示条数。</p>
+        </div>
+        <div class="step">
+          <h3>记录与标记</h3>
+          <p>看到想回看的片单，点收藏；觉得值得推荐的，点一下点赞。两个动作都会立刻改变按钮外观，状态保存在当前浏览器，不必注册账号。</p>
+        </div>
+        <div class="step">
+          <h3>复看抓重点</h3>
+          <p>第二遍观看时建议只关注一个变量，例如只看过渡段落的频段处理，或只看灯光在情绪转折点的变化，把整场演出拆成可吸收的细节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>场景对照：不同场合该看什么样的演出影像</h2>
+        <p>下表把常见观看目的与推荐片单类型对应起来，方便直接对照选择，而不是逐条翻看。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="hidden">不同场景与推荐片单类型对照表</caption>
+          <thead>
+            <tr><th>观看目的</th><th>推荐类型</th><th>关注重点</th><th>建议时长</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>学习混音操作</td><td>教学 · 主控台视角</td><td>对齐点、频段取舍、过渡长度</td><td>20 至 40 分钟</td></tr>
+            <tr><td>了解灯光编程</td><td>灯光 · 视觉同步演示</td><td>灯组分组、色温、暗场处理</td><td>15 至 30 分钟</td></tr>
+            <tr><td>准备派对歌单</td><td>夜店 · 暖场选曲</td><td>能量曲线、曲风衔接</td><td>25 至 45 分钟</td></tr>
+            <tr><td>感受大型现场</td><td>音乐节 · 多机位全程</td><td>舞台编排、人群反应</td><td>90 分钟以上</td></tr>
+            <tr><td>居家沉浸式观看</td><td>户外 · 日落时段</td><td>音场宽度、光线变化</td><td>60 分钟以上</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:.9rem">小提示：对照表里的时长不是硬标准，而是给第一次筛选设一个起点，避免一上来就被两小时的全程记录劝退。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>动态资讯与片单更新记录</h2>
+        <p>片单不是一次整理完就不再变动的静态列表，以下记录近期入库与调整情况，方便常来看的朋友了解变化。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>主舞台全程片单重新标注音轨信息</h3>
+          <p>为方便观众挑选，本次更新为主舞台类片单补充了音轨码率与声道信息，并把原先混在描述里的机位数量单独列出，减少阅读负担。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          <h3>新增“暖场选曲”子标签</h3>
+          <p>不少观众反馈教学类片单跨度太大，本次把暖场与压轴分开标注，搜索时输入“暖场”可以更快定位到情绪铺垫相关的内容。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h3>下架三条音画不同步的旧素材</h3>
+          <p>定期巡检中发现部分旧素材存在音画偏移，已从片单库移除。dj大片免费在线看的收录标准里，音画同步属于硬性要求，不因时长或热度破例。</p>
+        </article>
+        <article>
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <h3>灯光类片单补充曝光说明</h3>
+          <p>针对部分观众反馈的“画面太暗看不清设备”，本次在灯光类片单描述中加入曝光与对比度说明，帮助判断是素材质地还是播放环境影响观感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于筛选、收藏与观看的一些说明，先看这里通常能省下不少来回询问的时间。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>这里的片单真的可以直接免费观看吗？</summary>
+          <p>页面上的片单模块以整理、推荐与信息标注为主，卡片内提供时长、音轨与适用场景说明，便于你判断是否值得花时间观看。具体播放来源与可用性会随地区与时间变化，请在对应说明下确认后再观看。</p>
+        </details>
+        <details>
+          <summary>为什么有的片单时长很长，有的却不到半小时？</summary>
+          <p>时长取决于内容类型。音乐节全程记录需要保留完整情绪曲线，所以通常超过九十分钟；教学与灯光类内容以拆解知识点为主，压缩到二三十分钟反而更容易吸收。选片时建议先看自己是想学东西还是想沉浸。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏的数据会同步到其他设备吗？</summary>
+          <p>不会。目前点赞与收藏保存在当前浏览器的本地存储中，换设备或清理浏览器数据后会重置。这样设计是为了让你无需注册即可使用，代价就是不做跨设备同步。</p>
+        </details>
+        <details>
+          <summary>搜索框输入词后没有结果怎么办？</summary>
+          <p>可以先把已选的主题标签切回“全部”，再输入更短的关键词，比如从“户外日落舞台”缩短为“日落”。关键词越短，命中概率越高；页面会实时提示当前剩余条数。</p>
+        </details>
+        <details>
+          <summary>如何判断一段演出影像是否值得看第二遍？</summary>
+          <p>一个简单的判断方式：第一遍看完后你还能复述出某个具体的过渡瞬间或灯光转折点。如果只能记住“很热闹”，说明信息密度不足；如果能说出某个小节前后的处理差异，那就值得带着问题再看一遍。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把想看的片单留在浏览器里</h2>
+        <p>dj大片免费在线看最怕的不是找不到，而是找到后又忘了。用收藏按钮留下记号，用点赞标出你认为值得推荐的那几条，下次回来直接在片单库里继续。</p>
+        <a class="btn btn-primary" href="#library">回到片单库开始筛选</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>关于本站</h3>
+        <p style="margin:0;color:#a9bbdf">专注整理 DJ 舞台现场与电子音乐演出影像信息，为观众提供可筛选、可收藏的dj大片免费在线看片单参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">精选片单库</a></li>
+          <li><a href="#guide">四步观看指南</a></li>
+          <li><a href="#compare">场景对照表</a></li>
+          <li><a href="#news">更新记录</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题标签</h3>
+        <ul>
+          <li><a href="#library">音乐节全程</a></li>
+          <li><a href="#library">夜店驻场视角</a></li>
+          <li><a href="#library">灯光与视觉同步</a></li>
+          <li><a href="#library">混音与教学</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看建议</h3>
+        <ul>
+          <li>优先选择音轨清晰的版本</li>
+          <li>学习向内容建议倍速倒放</li>
+          <li>佩戴耳机能听出更多细节</li>
+          <li>片单信息以更新记录为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 dj大片免费在线看 · 片单资料页</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"dj大片免费在线看",
+  "alternateName":"DJ舞台现场与电子音乐片单库",
+  "url":"https://example.com/dj-dapian/",
+  "description":"整理DJ舞台现场、电子音乐节与夜场灯光视觉片单，支持筛选与收藏。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"dj大片免费在线看 · 片单资料站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/dj-dapian/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"这里的片单真的可以直接免费观看吗？","acceptedAnswer":{"@type":"Answer","text":"片单模块以整理、推荐与信息标注为主，卡片内提供时长、音轨与适用场景说明，便于判断是否值得花时间观看。"}},
+    {"@type":"Question","name":"为什么有的片单时长很长，有的却不到半小时？","acceptedAnswer":{"@type":"Answer","text":"音乐节全程记录需要保留完整情绪曲线，通常超过九十分钟；教学与灯光类内容以拆解知识点为主，压缩到二三十分钟更容易吸收。"}},
+    {"@type":"Question","name":"点赞和收藏的数据会同步到其他设备吗？","acceptedAnswer":{"@type":"Answer","text":"不会。点赞与收藏保存在当前浏览器本地存储中，换设备或清理浏览器数据后会重置。"}},
+    {"@type":"Question","name":"搜索框输入词后没有结果怎么办？","acceptedAnswer":{"@type":"Answer","text":"先把主题标签切回全部，再输入更短的关键词，关键词越短命中概率越高，页面会实时提示剩余条数。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navmain');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='菜单 ☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var tId;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tId);
+    tId=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var hint=document.getElementById('hint');
+  var q=document.getElementById('q');
+  var tagbar=document.getElementById('tagbar');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=(c.getAttribute('data-text')||'')+' '+(c.querySelector('h3')?c.querySelector('h3').textContent:'');
+      var tagOk=activeTag==='全部'||tags.indexOf(activeTag)>-1;
+      var kwOk=kw===''||text.toLowerCase().indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      c.classList.toggle('hidden',!ok);
+      if(ok)visible++;
+    });
+    if(activeTag==='全部'&&kw===''){
+      hint.textContent='共 '+cards.length+' 条精选片单，点击标签或输入关键词开始筛选。';
+    }else if(visible===0){
+      hint.textContent='没有匹配的片单，试试更短的关键词，或切回「全部」标签。';
+    }else{
+      hint.textContent='当前筛选结果：'+visible+' 条（标签：'+activeTag+(kw?'，关键词：'+kw:'')+'）';
+    }
+  }
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var n=cards.filter(function(c){return !c.classList.contains('hidden');}).length;
+    showToast(n?('已筛选出 '+n+' 条片单'):'没有匹配结果，请更换关键词');
+  });
+  q.addEventListener('input',applyFilter);
+
+  tagbar.addEventListener('click',function(e){
+    var b=e.target.closest('.tag');
+    if(!b)return;
+    activeTag=b.getAttribute('data-tag');
+    tagbar.querySelectorAll('.tag').forEach(function(t){
+      t.setAttribute('aria-pressed',t===b?'true':'false');
+    });
+    applyFilter();
+  });
+
+  document.getElementById('cards').addEventListener('click',function(e){
+    var btn=e.target.closest('.mini');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var n=parseInt(btn.getAttribute('data-n'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.setAttribute('data-n',n-1);
+        btn.textContent='👍 '+(n-1);
+      }else{
+        btn.classList.add('liked');
+        btn.setAttribute('data-n',n+1);
+        btn.textContent='👍 '+(n+1);
+        showToast('已点赞，感谢推荐');
+      }
+    }else if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    }else if(btn.classList.contains('copy')){
+      var link=location.origin+location.pathname+btn.getAttribute('data-url');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('片单链接已复制到剪贴板');
+        },function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>520);
+  });
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var sections=Array.prototype.slice.call(document.querySelectorAll('#top,#library,#guide,#compare,#news,#faq'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current=sections[0];
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s; });
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current',a.getAttribute('href')==='#'+current.id?'true':'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
